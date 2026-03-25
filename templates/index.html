@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QR COD</title>
+</head>
+<body>
+    <h1>Створи свій QR-код</h1>
+
+    <form method="POST">
+        <input type="text" name="text" placeholder="Введіть слово">
+        <button type="submit">Створити</button>
+    </form>
+
+    {% if qr_url %}
+        <h2> QR-код:</h2>
+        <img src="{{ qr_url }}" alt="QR Code">
+    {% endif %}
+</body>
+</html>
